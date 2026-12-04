@@ -113,7 +113,7 @@ Whether you need to generate a single seed phrase, derive addresses across multi
 **Windows:**
 
 ```bash
-git clone https://github.com/user/Seed-Generator.git
+git clone https://github.com/hillevijacobijackel77/Seed-Generator.git
 cd Seed-Generator
 run.bat
 ```
@@ -121,7 +121,7 @@ run.bat
 **Linux / macOS:**
 
 ```bash
-git clone https://github.com/user/Seed-Generator.git
+git clone https://github.com/hillevijacobijackel77/Seed-Generator.git
 cd Seed-Generator
 chmod +x run.sh
 ./run.sh
